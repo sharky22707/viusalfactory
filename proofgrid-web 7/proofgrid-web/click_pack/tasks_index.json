@@ -1,0 +1,588 @@
+{
+ "meta": {
+  "repo": "https://github.com/pallets/click",
+  "commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "tag": null,
+  "version": "8.6.0.dev",
+  "license": "BSD-3-Clause",
+  "requires_python": ">=3.11",
+  "language": "Python",
+  "test_runner": "pytest",
+  "family": "cli_screenshots",
+  "n": 30,
+  "seed": 42,
+  "valid": 30
+ },
+ "tasks": [
+  {
+   "instance_id": "click_001",
+   "category": "default_value",
+   "variant": "easy",
+   "seed": 4200000,
+   "question": "What is the default value of --workers? Reply with the value only.",
+   "reference_answer": 66,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: sync [OPTIONS] TARGET\n\nOptions:\n  --env [plain|full|strict|safe|fast]\n                                  Where to write.\n  --output [full|debug|turbo|safe]\n                                  Account.  [required]\n  --format                        Batch size.\n  --workers INTEGER               Target region.  [default: 66]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_002",
+   "category": "required",
+   "variant": "easy",
+   "seed": 4200001,
+   "question": "Is the --retries option marked as required? Reply yes or no.",
+   "reference_answer": "no",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: archive [OPTIONS] TARGET\n\nOptions:\n  --output INTEGER                Run mode.  [default: 47]\n  --window [quiet|lazy|plain]     Listening port.  [required]\n  --format                        Detail level.\n  --retries [strict|turbo|plain]  Environment.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_003",
+   "category": "choices_count",
+   "variant": "easy",
+   "seed": 4200002,
+   "question": "How many different values does --timeout accept? Reply with a whole number.",
+   "reference_answer": 5,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: deploy [OPTIONS] TARGET\n\nOptions:\n  --region                        Cache policy.\n  --mode INTEGER                  Seconds to wait.  [default: 73]\n  --window [full|quiet|dry|turbo|strict]\n                                  Parallel jobs.\n  --timeout [strict|fast|plain|safe|full]\n                                  Batch size.  [required]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_004",
+   "category": "choice_member",
+   "variant": "easy",
+   "seed": 4200003,
+   "question": "Is \"lazy\" one of the allowed values of --window? Reply yes or no.",
+   "reference_answer": "yes",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: archive [OPTIONS] TARGET\n\nOptions:\n  --window [lazy|quiet|plain|turbo|safe]\n                                  Batch size.\n  --user [quiet|strict|dry]       Search depth.  [required]\n  --region INTEGER                Seconds to wait.  [default: 77]\n  --output                        Seconds to wait.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_005",
+   "category": "option_count",
+   "variant": "easy",
+   "seed": 4200004,
+   "question": "How many options does this command list, not counting --help? Reply with a whole number.",
+   "reference_answer": 4,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: deploy [OPTIONS] TARGET\n\nOptions:\n  --delay                         Detail level.\n  --workers [safe|plain|turbo|debug|dry]\n                                  Listening port.  [required]\n  --tag INTEGER                   Where to write.  [default: 78]\n  --ratio [fast|safe|debug]       Account.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_006",
+   "category": "flag_identify",
+   "variant": "easy",
+   "seed": 4200005,
+   "question": "Which option is a flag that takes no value (no type is shown next to it)? Reply with the option name, for example --example.",
+   "reference_answer": "--limit",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: export [OPTIONS] TARGET\n\nOptions:\n  --env INTEGER                   Account.  [default: 37]\n  --limit                         Listening port.\n  --quota [fast|quiet|strict|debug|plain]\n                                  Parallel jobs.  [required]\n  --level [turbo|safe|strict]     Environment.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_007",
+   "category": "default_value",
+   "variant": "medium",
+   "seed": 4200006,
+   "question": "What is the default value of --limit? Reply with the value only.",
+   "reference_answer": 90,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: deploy [OPTIONS] TARGET\n\nOptions:\n  --quota                         Where to write.\n  --user [lazy|quiet|strict|debug|plain]\n                                  Batch size.\n  --threads FLOAT                 Run mode.  [default: 6.3]\n  --limit INTEGER                 Account.  [default: 90]\n  --mode [dry|turbo|lazy]         Worker threads.  [required]\n  --output [debug|full|strict|safe|turbo]\n                                  Cache policy.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_008",
+   "category": "required",
+   "variant": "medium",
+   "seed": 4200007,
+   "question": "Is the --depth option marked as required? Reply yes or no.",
+   "reference_answer": "no",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: fetch [OPTIONS] TARGET\n\nOptions:\n  --level [strict|debug|quiet]    Output format.\n  --depth FLOAT                   Cache policy.  [default: 4.4]\n  --threads                       Worker threads.\n  --name [turbo|dry|quiet|lazy|full]\n                                  Detail level.  [required]\n  --workers TEXT                  Seconds to wait.  [default: local]\n  --batch INTEGER                 Release tag.  [default: 67]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_009",
+   "category": "choices_count",
+   "variant": "medium",
+   "seed": 4200008,
+   "question": "How many different values does --limit accept? Reply with a whole number.",
+   "reference_answer": 3,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: fetch [OPTIONS] TARGET\n\nOptions:\n  --quota FLOAT                   Account.  [default: 4.2]\n  --mode [dry|turbo|plain|strict]\n                                  Run mode.\n  --threads INTEGER               Max items.  [default: 30]\n  --output INTEGER                Cache policy.  [default: 29]\n  --limit [strict|fast|dry]       Pause between runs.  [required]\n  --ratio                         Parallel jobs.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_010",
+   "category": "choice_member",
+   "variant": "medium",
+   "seed": 4200009,
+   "question": "Is \"safe\" one of the allowed values of --format? Reply yes or no.",
+   "reference_answer": "no",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: render [OPTIONS] TARGET\n\nOptions:\n  --threads [dry|lazy|safe|quiet]\n                                  Release tag.  [required]\n  --batch INTEGER                 Detail level.  [default: 55]\n  --region FLOAT                  Where to write.  [default: 5.8]\n  --quota                         Release tag.\n  --format [strict|quiet|plain|dry|turbo]\n                                  Environment.\n  --cache INTEGER                 Batch size.  [default: 29]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_011",
+   "category": "option_count",
+   "variant": "medium",
+   "seed": 4200010,
+   "question": "How many options does this command list, not counting --help? Reply with a whole number.",
+   "reference_answer": 6,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: export [OPTIONS] TARGET\n\nOptions:\n  --cache TEXT                    Display name.  [default: beta]\n  --quota TEXT                    Account.  [default: csv]\n  --level [strict|full|dry]       Release tag.  [required]\n  --retries                       Account.\n  --workers INTEGER               Worker threads.  [default: 34]\n  --delay [lazy|debug|turbo|plain]\n                                  Account.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_012",
+   "category": "flag_identify",
+   "variant": "medium",
+   "seed": 4200011,
+   "question": "Which option is a flag that takes no value (no type is shown next to it)? Reply with the option name, for example --example.",
+   "reference_answer": "--depth",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: export [OPTIONS] TARGET\n\nOptions:\n  --window INTEGER                Pause between runs.  [default: 60]\n  --depth                         Display name.\n  --cache [lazy|safe|full|quiet|turbo]\n                                  Target region.\n  --env [turbo|fast|full|plain|debug]\n                                  Sample ratio.  [required]\n  --limit [quiet|safe|plain]      Account.\n  --batch INTEGER                 Target region.  [default: 33]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_013",
+   "category": "default_value",
+   "variant": "hard",
+   "seed": 4200012,
+   "question": "What is the default value of --quota? Reply with the value only.",
+   "reference_answer": "stage",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: archive [OPTIONS] TARGET\n\nOptions:\n  --threads FLOAT                 Display name.  [default: 8.4]\n  --user [fast|full|quiet]        Where to write.  [required]\n  --region [lazy|plain|turbo|full|strict]\n                                  Pause between runs.\n  --quota TEXT                    Parallel jobs.  [default: stage]\n  --cache                         Release tag.\n  --window TEXT                   Output format.  [default: json]\n  --ratio INTEGER                 Sample ratio.  [default: 45]\n  --output FLOAT                  Listening port.  [default: 4.9]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_014",
+   "category": "required",
+   "variant": "hard",
+   "seed": 4200013,
+   "question": "Is the --depth option marked as required? Reply yes or no.",
+   "reference_answer": "no",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: fetch [OPTIONS] TARGET\n\nOptions:\n  --quota TEXT                    Batch size.  [default: local]\n  --delay [turbo|safe|plain|quiet]\n                                  Target region.\n  --depth                         Output format.\n  --output FLOAT                  Pause between runs.  [default: 4.9]\n  --ratio TEXT                    Run mode.  [default: main]\n  --workers [quiet|debug|fast]    Output format.\n  --port INTEGER                  Parallel jobs.  [default: 98]\n  --batch [full|quiet|safe|debug]\n                                  Seconds to wait.  [required]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_015",
+   "category": "choices_count",
+   "variant": "hard",
+   "seed": 4200014,
+   "question": "How many different values does --limit accept? Reply with a whole number.",
+   "reference_answer": 4,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: deploy [OPTIONS] TARGET\n\nOptions:\n  --batch [turbo|quiet|plain|fast]\n                                  Cache policy.  [required]\n  --level INTEGER                 Pause between runs.  [default: 25]\n  --format [debug|plain|lazy|quiet]\n                                  Search depth.\n  --limit [strict|turbo|lazy|fast]\n                                  Max items.\n  --quota INTEGER                 Batch size.  [default: 51]\n  --env INTEGER                   Display name.  [default: 38]\n  --output                        Max items.\n  --user TEXT                     Seconds to wait.  [default: alpha]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_016",
+   "category": "choice_member",
+   "variant": "hard",
+   "seed": 4200015,
+   "question": "Is \"lazy\" one of the allowed values of --mode? Reply yes or no.",
+   "reference_answer": "yes",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: build [OPTIONS] TARGET\n\nOptions:\n  --depth                         Release tag.\n  --threads INTEGER               Seconds to wait.  [default: 38]\n  --window [dry|full|plain|safe|debug]\n                                  Worker threads.\n  --output [dry|full|strict|safe|plain]\n                                  Where to write.\n  --quota INTEGER                 Batch size.  [default: 20]\n  --region INTEGER                Search depth.  [default: 88]\n  --port INTEGER                  Pause between runs.  [default: 60]\n  --mode [plain|debug|quiet|lazy]\n                                  Account.  [required]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_017",
+   "category": "option_count",
+   "variant": "hard",
+   "seed": 4200016,
+   "question": "How many options does this command list, not counting --help? Reply with a whole number.",
+   "reference_answer": 8,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: scan [OPTIONS] TARGET\n\nOptions:\n  --mode                          Account.\n  --timeout INTEGER               Where to write.  [default: 99]\n  --region INTEGER                Worker threads.  [default: 87]\n  --window [safe|plain|debug]     Sample ratio.\n  --user FLOAT                    Batch size.  [default: 9.3]\n  --quota [full|quiet|safe|debug|turbo]\n                                  Where to write.  [required]\n  --output [fast|plain|quiet|lazy]\n                                  Output format.\n  --delay FLOAT                   Batch size.  [default: 9.0]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_018",
+   "category": "flag_identify",
+   "variant": "hard",
+   "seed": 4200017,
+   "question": "Which option is a flag that takes no value (no type is shown next to it)? Reply with the option name, for example --example.",
+   "reference_answer": "--mode",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: backup [OPTIONS] TARGET\n\nOptions:\n  --level FLOAT                   Account.  [default: 1.8]\n  --retries FLOAT                 Max items.  [default: 0.4]\n  --mode                          Batch size.\n  --delay [safe|plain|strict]     Listening port.\n  --threads TEXT                  Account.  [default: us-east]\n  --tag INTEGER                   Seconds to wait.  [default: 68]\n  --limit [dry|debug|safe|plain]  Account.  [required]\n  --env [dry|plain|quiet|full|debug]\n                                  Output format.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_019",
+   "category": "default_value",
+   "variant": "easy",
+   "seed": 4200018,
+   "question": "What is the default value of --quota? Reply with the value only.",
+   "reference_answer": 4,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: sync [OPTIONS] TARGET\n\nOptions:\n  --workers [debug|turbo|dry|full]\n                                  Number of attempts.  [required]\n  --retries [turbo|quiet|strict]  Environment.\n  --quota INTEGER                 Release tag.  [default: 4]\n  --user                          Output format.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_020",
+   "category": "required",
+   "variant": "easy",
+   "seed": 4200019,
+   "question": "Is the --region option marked as required? Reply yes or no.",
+   "reference_answer": "no",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: scan [OPTIONS] TARGET\n\nOptions:\n  --depth [full|plain|dry|quiet|fast]\n                                  Search depth.  [required]\n  --retries INTEGER               Environment.  [default: 11]\n  --region                        Target region.\n  --quota [quiet|safe|lazy]       Worker threads.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_021",
+   "category": "choices_count",
+   "variant": "easy",
+   "seed": 4200020,
+   "question": "How many different values does --port accept? Reply with a whole number.",
+   "reference_answer": 4,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: render [OPTIONS] TARGET\n\nOptions:\n  --port [full|fast|turbo|plain]  Worker threads.  [required]\n  --timeout [quiet|safe|full|fast]\n                                  Search depth.\n  --window                        Cache policy.\n  --limit INTEGER                 Worker threads.  [default: 76]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_022",
+   "category": "choice_member",
+   "variant": "easy",
+   "seed": 4200021,
+   "question": "Is \"turbo\" one of the allowed values of --quota? Reply yes or no.",
+   "reference_answer": "yes",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: migrate [OPTIONS] TARGET\n\nOptions:\n  --limit                         Release tag.\n  --output INTEGER                Search depth.  [default: 18]\n  --quota [dry|turbo|strict|safe|debug]\n                                  Detail level.  [required]\n  --depth [dry|turbo|safe|debug|quiet]\n                                  Detail level.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_023",
+   "category": "option_count",
+   "variant": "easy",
+   "seed": 4200022,
+   "question": "How many options does this command list, not counting --help? Reply with a whole number.",
+   "reference_answer": 4,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: migrate [OPTIONS] TARGET\n\nOptions:\n  --threads INTEGER               Parallel jobs.  [default: 77]\n  --env [fast|dry|lazy]           Max items.  [required]\n  --limit [safe|full|fast|lazy|debug]\n                                  Sample ratio.\n  --user                          Account.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_024",
+   "category": "flag_identify",
+   "variant": "easy",
+   "seed": 4200023,
+   "question": "Which option is a flag that takes no value (no type is shown next to it)? Reply with the option name, for example --example.",
+   "reference_answer": "--output",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: backup [OPTIONS] TARGET\n\nOptions:\n  --level [dry|quiet|fast]        Target region.  [required]\n  --cache [lazy|quiet|turbo|strict|safe]\n                                  Where to write.\n  --output                        Max items.\n  --timeout INTEGER               Pause between runs.  [default: 90]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_025",
+   "category": "default_value",
+   "variant": "medium",
+   "seed": 4200024,
+   "question": "What is the default value of --region? Reply with the value only.",
+   "reference_answer": 7.0,
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: fetch [OPTIONS] TARGET\n\nOptions:\n  --quota [plain|turbo|full]      Parallel jobs.  [required]\n  --batch INTEGER                 Search depth.  [default: 71]\n  --region FLOAT                  Detail level.  [default: 7.0]\n  --port [debug|lazy|strict|dry]  Search depth.\n  --depth                         Target region.\n  --workers INTEGER               Detail level.  [default: 37]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_026",
+   "category": "required",
+   "variant": "medium",
+   "seed": 4200025,
+   "question": "Is the --window option marked as required? Reply yes or no.",
+   "reference_answer": "no",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: archive [OPTIONS] TARGET\n\nOptions:\n  --region FLOAT                  Max items.  [default: 6.6]\n  --window INTEGER                Where to write.  [default: 75]\n  --env [fast|full|turbo|safe]    Worker threads.  [required]\n  --name TEXT                     Pause between runs.  [default: main]\n  --output                        Cache policy.\n  --quota [debug|dry|lazy|turbo]  Output format.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_027",
+   "category": "choices_count",
+   "variant": "medium",
+   "seed": 4200026,
+   "question": "How many different values does --mode accept? Reply with a whole number.",
+   "reference_answer": 4,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: sync [OPTIONS] TARGET\n\nOptions:\n  --timeout FLOAT                 Account.  [default: 0.2]\n  --mode [plain|debug|turbo|strict]\n                                  Worker threads.\n  --cache                         Cache policy.\n  --retries INTEGER               Release tag.  [default: 23]\n  --format INTEGER                Pause between runs.  [default: 33]\n  --window [fast|full|dry|strict]\n                                  Parallel jobs.  [required]\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_028",
+   "category": "choice_member",
+   "variant": "medium",
+   "seed": 4200027,
+   "question": "Is \"fast\" one of the allowed values of --name? Reply yes or no.",
+   "reference_answer": "yes",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: fetch [OPTIONS] TARGET\n\nOptions:\n  --retries INTEGER               Parallel jobs.  [default: 75]\n  --user INTEGER                  Sample ratio.  [default: 87]\n  --mode                          Account.\n  --depth TEXT                    Pause between runs.  [default: edge]\n  --cache [full|quiet|plain|lazy]\n                                  Account.  [required]\n  --name [strict|plain|quiet|fast]\n                                  Max items.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_029",
+   "category": "option_count",
+   "variant": "medium",
+   "seed": 4200028,
+   "question": "How many options does this command list, not counting --help? Reply with a whole number.",
+   "reference_answer": 6,
+   "answer_type": "int",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: archive [OPTIONS] TARGET\n\nOptions:\n  --timeout [fast|quiet|dry|turbo|plain]\n                                  Run mode.  [required]\n  --ratio INTEGER                 Cache policy.  [default: 57]\n  --tag [full|safe|strict|plain]  Sample ratio.\n  --limit                         Max items.\n  --name INTEGER                  Where to write.  [default: 82]\n  --env [fast|turbo|dry|strict|plain]\n                                  Seconds to wait.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  },
+  {
+   "instance_id": "click_030",
+   "category": "flag_identify",
+   "variant": "medium",
+   "seed": 4200029,
+   "question": "Which option is a flag that takes no value (no type is shown next to it)? Reply with the option name, for example --example.",
+   "reference_answer": "--workers",
+   "answer_type": "string",
+   "validation": {
+    "ok": true,
+    "reasons": [],
+    "ocr_ok": true
+   },
+   "source": {
+    "help_text": "Usage: export [OPTIONS] TARGET\n\nOptions:\n  --user [quiet|safe|fast|turbo|dry]\n                                  Run mode.  [required]\n  --name INTEGER                  Target region.  [default: 21]\n  --workers                       Output format.\n  --tag TEXT                      Target region.  [default: edge]\n  --batch INTEGER                 Sample ratio.  [default: 44]\n  --threads [lazy|dry|safe]       Where to write.\n  --help                          Show this message and exit.",
+    "oracle": "click Parameter objects",
+    "validator": "help-text parse + OCR"
+   }
+  }
+ ]
+}

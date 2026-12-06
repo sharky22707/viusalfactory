@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://openrouter.ai; base-uri 'none'; form-action 'none'">
+  <title>ProofGrid-Audit · Live Visual Benchmark</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="side">
+    <div class="brand"><span id="logo"></span><span>ProofGrid<b>-Audit</b></span></div>
+    <nav id="nav">
+      <button data-view="generate" class="active">1 · Generate</button>
+      <button data-view="evaluate">2 · Arena (live)</button>
+      <button data-view="compare">3 · Head-to-head</button>
+      <button data-view="overview">Stats</button>
+      <button data-view="instances">Instances</button>
+      <button data-view="failures">Failures</button>
+      <button data-view="baselines">Baselines</button>
+      <button data-view="about">About &amp; validation</button>
+    </nav>
+    <div class="deco" id="deco"></div>
+    <div class="side-foot"><div id="mode" class="pill demo">no data yet</div></div>
+  </aside>
+  <main>
+    <header class="top"><h1 id="title">Generate</h1>
+      <div class="filters" id="filters"><label title="Type of question">Question type <select id="f-cat"></select></label><label title="How hard the task is: more objects or options, smaller text">Difficulty <select id="f-var"></select></label></div></header>
+    <section id="view"></section>
+  </main>
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-box"><button id="modal-x" aria-label="Close">×</button><div id="modal-body"></div></div></div>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="js/generator.js"></script>
+  <script src="js/evaluator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
